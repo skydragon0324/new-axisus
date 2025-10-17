@@ -58,202 +58,204 @@
 
 </p>
 
-# AXISUS MES - Sistema de Gestão de Produção
+# AXISUS MES - Production Management System
 
 ## 📋 Descrição
 
-AXISUS MES é um sistema completo de gestão de produção industrial com monitoramento em tempo real, análise de OEE (Overall Equipment Effectiveness) e controle de máquinas. A aplicação oferece uma plataforma integrada para gerenciamento de operações de produção, análise de desempenho e tomada de decisão baseada em dados.
+AXISUS MES is a comprehensive industrial production management system with real-time monitoring, OEE (Overall Equipment Effectiveness) analysis, and machine control. The application offers an integrated platform for production operations management, performance analysis, and data-driven decision-making.
 
 https://github.com/user-attachments/assets/4c0254ec-f761-4a1f-8f45-27e2f674c4d3
 
-## ✨ Funcionalidades
+## ✨ Features
 
-- **Dashboard Executivo**: Visão geral do desempenho da produção
-- **Dashboard Tático**: Análise detalhada de indicadores
-- **Ordens de Produção**: Gestão de ordens de produção
-- **Registro de Produção**: Controle de produção em tempo real
-- **Análise de Qualidade**: Monitoramento e análise de qualidade
-- **Análise de Disponibilidade**: Avaliação da disponibilidade de equipamentos
-- **Análise de Performance**: Análise do desempenho produtivo
-- **Análise de Paradas**: Identificação e análise de paradas de equipamentos
-- **Análise de Fluxo**: Monitoramento do fluxo de produção
-- **Gestão de Usuários**: Controle de acesso e permissões
-- **Gestão de Grupos**: Organização de usuários em grupos
-- **Gestão de Produtos**: Catalogação e controle de produtos
-- **Parâmetros**: Configurações do sistema
-- **Interface Operacional**: Tela específica para operadores de máquina
+- **Executive Dashboard**: Overview of production performance
+- **Tactical Dashboard**: Detailed analysis of indicators
+- **Production Orders**: Production order management
+- **Production Record**: Real-time production control
+- **Quality Analysis**: Quality monitoring and analysis
+- **Availability Analysis**: Equipment availability assessment
+- **Performance Analysis**: Analysis of production performance
+- **Stoppage Analysis**: Identification and analysis of equipment downtime
+- **Flow Analysis**: Production flow monitoring
+- **User Management**: Access and permission control
+- **Group Management**: Organization of users into groups
+- **Product Management**: Product cataloging and control
+- **Parameters**: System settings
+- **Operational Interface**: Specific screen for machine operators
 
-## 🛠️ Tecnologias Utilizadas
 
-### Linguagens
-- **TypeScript**: Superset tipado do JavaScript
-- **JavaScript**: Linguagem de programação
+## 🛠️ Technologies Used
 
-### Framework e Bibliotecas
-- **React 18.3.1**: Biblioteca JavaScript para construção de interfaces
-- **React Router DOM**: Roteamento e navegação entre páginas
-- **Vite 5.4.19**: Ferramenta de build rápida
-- **Tailwind CSS**: Framework CSS utilitário
-- **Radix UI**: Componentes primitivos sem estilos
-- **shadcn/ui**: Biblioteca de componentes acessíveis e customizáveis
+### Languages
+- **TypeScript**: Typed superset of JavaScript
+- **JavaScript**: Programming language
 
-### Gerenciamento de Estado e Dados
-- **React Query (TanStack Query)**: Gerenciamento de cache e sincronização de dados
-- **React Hook Form**: Gerenciamento de formulários
-- **Zod**: Validação de esquemas
+### Frameworks and Libraries
+- **React 18.3.1**: JavaScript library for building interfaces
+- **React Router DOM**: Routing and navigation between pages
+- **Vite 5.4.19**: Rapid build tool
+- **Tailwind CSS**: Utility CSS framework
+- **Radix UI**: Styleless primitive components
+- **shadcn/ui**: Library of accessible and customizable components
 
-### Componentes e UI
-- **Radix UI Primitives**: Componentes acessíveis e não estilizados
-- **Lucide React**: Ícones SVG
-- **Recharts**: Biblioteca de visualização de dados
-- **Date-fns**: Manipulação de datas
-- **Sonner**: Notificações toast
-- **Cmdk**: Componente de comando (command palette)
+### State and Data Management
+- **React Query (TanStack Query)**: Cache management and data synchronization
+- **React Hook Form**: Form management
+- **Zod**: Schema validation
 
-### Utilitários
-- **Class Variance Authority**: Utilitário para variantes de classes
-- **CLSX**: Utilitário para condicional de classes CSS
-- **Tailwind Merge**: Mesclagem segura de classes Tailwind
-- **Input OTP**: Componente de verificação de código de uso único
+### Components and UI
+- **Radix UI Primitives**: Accessible components and non-styled
+- **Lucide React**: SVG icons
+- **Recharts**: Data visualization library
+- **Date-fns**: Date manipulation
+- **Sonner**: Toast notifications
+- **Cmdk**: Command palette component
 
-### Estilização
-- **Tailwind CSS 3.4.17**: Framework de estilização utilitário
-- **Tailwind CSS Animate**: Animações prontas para Tailwind
-- **Tailwind CSS Typography**: Plugin para estilização de conteúdo
+### Utilities
+- **Class Variance Authority**: Utility for class variants
+- **CLSX**: Utility for CSS class conditionals
+- **Tailwind Merge**: Secure Tailwind class merging
+- **Input OTP**: Single-use code verification component
 
-## 🏗️ Estrutura do Projeto
+### Styling
+- **Tailwind CSS 3.4.17**: Utility styling framework
+- **Tailwind CSS Animate**: Tailwind-ready animations
+- **Tailwind CSS Typography**: Plugin for content styling
+
+## 🏗️ Structure Project
 
 ```
 src/
-├── components/          # Componentes reutilizáveis da aplicação
-│   ├── ui/             # Componentes de UI (shadcn/ui)
-│   └── AppSidebar.tsx  # Barra lateral da aplicação
-├── pages/              # Componentes das páginas da aplicação
-│   ├── Dashboard.tsx   # Dashboard executivo
-│   ├── DashboardTatico.tsx # Dashboard tático
-│   ├── Analise*.tsx    # Páginas de análise (Qualidade, Disponibilidade, etc.)
-│   ├── Gestao*.tsx     # Páginas de gestão (Usuários, Grupos, etc.)
-│   ├── Login.tsx       # Tela de login
-│   ├── NotFound.tsx    # Página de erro 404
-│   └── ...
-├── hooks/              # Hooks personalizados
-├── lib/                # Código de utilidades e funções auxiliares
-├── App.tsx             # Componente principal da aplicação
-├── main.tsx            # Ponto de entrada da aplicação
-├── index.css           # Estilos CSS globais
-└── App.css             # Estilos específicos da aplicação
+├── components/ # Reusable application components
+│ ├── ui/ # UI components (shadcn/ui)
+│ └── AppSidebar.tsx # Application sidebar
+├── pages/ # Application page components
+│ ├── Dashboard.tsx # Executive dashboard
+│ ├── DashboardTatico.tsx # Tactical dashboard
+│ ├── Analise*.tsx # Analysis pages (Quality, Availability, etc.)
+│ ├── Gestao*.tsx # Management pages (Users, Groups, etc.)
+│ ├── Login.tsx # Login screen
+│ ├── NotFound.tsx # 404 error page
+│ └── ...
+├── hooks/ # Custom hooks
+├── lib/ # Utility code and helper functions
+├── App.tsx # Main application component
+├── main.tsx # Application entry point
+├── index.css # Global CSS styles
+└── App.css # Application-specific styles
 ```
 
-## 🔧 Pré-requisitos
+## 🔧 Prerequisites
 
-Antes de começar, você precisará ter instalado:
+Before you begin, you'll need to have installed:
 
-- [Node.js](https://nodejs.org/) (versão 18 ou superior)
-- [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/)
+- [Node.js](https://nodejs.org/) (version 18 or higher)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 - [Git](https://git-scm.com/)
 
-## 🚀 Instalação e Execução
+## 🚀 Installation and Running
 
-### Instalação Local
+### Local Installation
 
-1. Clone o repositório:
+1. Clone the repository:
 ```bash
-git clone <url-do-repositorio>
+git clone <repository-url>
 cd artful-route-mapper
 ```
 
-2. Instale as dependências:
+2. Install the dependencies:
 ```bash
 npm install
 ```
 
-3. Inicie a aplicação em modo de desenvolvimento:
+3. Start the application in development mode:
 ```bash
 npm run dev
 ```
 
-A aplicação estará disponível em `http://localhost:8080`
+The application will be available at `http://localhost:8080`
 
-### Execução com Docker
+### Running with Docker
 
-A aplicação também pode ser executada usando Docker:
+The application can also be run using Docker:
 
-1. Certifique-se de ter o Docker instalado em seu sistema
+1. Make sure you have Docker installed on your system
 
-2. Execute a aplicação com docker-compose:
+2. Run the application with docker-compose:
 ```bash
 docker-compose up -d
 ```
 
-A aplicação estará disponível em `http://localhost`
+The application will be available at `http://localhost`
 
-3. Para parar a aplicação:
+3. To stop the application:
 ```bash
 docker-compose down
 ```
 
-## 📦 Scripts Disponíveis
+## 📦 Available Scripts
 
-No diretório do projeto, você pode executar:
+In the project directory, you can run:
 
-- `npm run dev` - Inicia o servidor de desenvolvimento com hot-reload
-- `npm run build` - Cria uma versão otimizada para produção na pasta `dist`
-- `npm run build:dev` - Cria uma versão de desenvolvimento na pasta `dist`
-- `npm run lint` - Executa o ESLint para verificar problemas de código
-- `npm run preview` - Inicia um servidor local para visualizar o build de produção
+- `npm run dev` - Starts the development server with hot-reload
+- `npm run build` - Creates a production-optimized build in the `dist` folder
+- `npm run build:dev` - Creates a development build in the `dist` folder
+- `npm run lint` - Runs ESLint to check for code issues
+- `npm run preview` - Starts a local server to preview the production build
 
 ## 🚢 Deploy
 
-### Para produção
-1. Execute o build de produção:
+### For production
+1. Run the production build:
 ```bash
 npm run build
 ```
 
-2. Os arquivos otimizados estarão disponíveis na pasta `dist`
+2. The optimized files will be Available in the `dist` folder
 
-3. Configure seu servidor web para servir os arquivos estáticos (ex: Nginx, Apache)
+3. Configure your web server to serve static files (e.g., Nginx, Apache)
 
-### Com Docker
-1. Use o Dockerfile para criar uma imagem:
+### With Docker
+1. Use the Dockerfile to create an image:
 ```bash
 docker build -t axisus-mes .
 ```
 
-2. Execute o container:
+2. Run the container:
 ```bash
 docker run -p 80:80 axisus-mes
 ```
 
-## 🧪 Testes
+## 🧪 Tests
 
-Ainda não há testes implementados, mas recomenda-se adicionar testes unitários e de integração com frameworks como Jest e React Testing Library.
+No tests have been implemented yet, but it is recommended to add unit and integration tests with frameworks such as Jest and React Testing Library.
 
-## 🤝 Contribuição
+## 🤝 Contribution
 
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/NovaFeature`)
-3. Faça commit das suas alterações (`git commit -m 'Adiciona nova feature'`)
-4. Faça push para a branch (`git push origin feature/NovaFeature`)
-5. Abra um Pull Request
+1. Fork the project
+2. Create a branch for your feature (`git checkout -b feature/NovaFeature`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push to the branch (`git push origin feature/NovaFeature`)
+5. Open a Pull Request
 
-## 📄 Licença
+## 📄 License
 
-Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
-AXISUS MES - Sistema de Gestão de Produção
+AXISUS MES - Production Management System
 
 ## 🐳 Docker
 
-O projeto inclui suporte para Docker e Docker Compose para facilitar a implantação em ambientes de produção. O Dockerfile utiliza uma abordagem de build em múltiplas etapas para otimizar o tamanho da imagem final.
+The project includes support for Docker and Docker Compose for easy deployment to production environments. The Dockerfile uses a multi-step build approach to optimize
+Set the final image size.
 
-## 🔒 Segurança
+## 🔒 Security
 
-O projeto implementa práticas recomendadas de segurança, incluindo:
+The project implements security best practices, including:
 
-- Tipagem estática com TypeScript
-- Validação de formulários com Zod
-- Componentes acessíveis com Radix UI
-- Gerenciamento seguro de estado com React Query
+- Static typing with TypeScript
+- Form validation with Zod
+- Accessible components with Radix UI
+- Secure state management with React Query
